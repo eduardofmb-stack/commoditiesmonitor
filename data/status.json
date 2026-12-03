@@ -1,5 +1,5 @@
 {
- "rodou_em_utc": "2026-12-02T11:45:13",
+ "rodou_em_utc": "2026-12-03T11:52:08",
  "fontes": {
   "futuros": {
    "linhas": 4030,
@@ -10,7 +10,7 @@
    "falhas": []
   },
   "ptax": {
-   "linhas": 2507,
+   "linhas": 2508,
    "falhas": []
   },
   "cftc": {
@@ -18,17 +18,17 @@
    "falhas": []
   },
   "b3": {
-   "linhas": 580,
+   "linhas": 599,
    "falhas": []
   },
   "cepea": {
    "linhas": 0,
    "falhas": [
-    "could not convert string to float: '¢ 441.36'"
+    "could not convert string to float: '¢ 443.58'"
    ]
   },
   "faep": {
-   "linhas": 32,
+   "linhas": 40,
    "falhas": []
   },
   "agrural": {
