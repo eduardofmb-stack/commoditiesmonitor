@@ -1,8 +1,8 @@
 {
- "rodou_em_utc": "2026-12-04T10:30:14",
+ "rodou_em_utc": "2026-12-05T10:26:22",
  "fontes": {
   "futuros": {
-   "linhas": 4029,
+   "linhas": 4016,
    "falhas": []
   },
   "continuo": {
@@ -18,17 +18,17 @@
    "falhas": []
   },
   "b3": {
-   "linhas": 618,
+   "linhas": 637,
    "falhas": []
   },
   "cepea": {
    "linhas": 0,
    "falhas": [
-    "could not convert string to float: '¢ 448.18'"
+    "could not convert string to float: '¢ 452.21'"
    ]
   },
   "faep": {
-   "linhas": 48,
+   "linhas": 56,
    "falhas": []
   },
   "agrural": {
@@ -37,9 +37,9 @@
   }
  },
  "painel": {
-  "futuros_recente": 317,
-  "historico_futuros": 4029,
-  "historico_continuo": 5025,
+  "futuros_recente": 320,
+  "historico_futuros": 4016,
+  "historico_continuo": 5026,
   "cftc": 780,
   "boi_recente": 80
  }
