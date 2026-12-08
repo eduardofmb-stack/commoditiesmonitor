@@ -1,13 +1,4 @@
 data,produto,simbolo,fechamento
-2016-12-05,Algodão,CT=F,72.31
-2016-12-05,Milho,ZC=F,349.5
-2016-12-05,Soja,ZS=F,1043.5
-2016-12-06,Algodão,CT=F,72.39
-2016-12-06,Milho,ZC=F,351.0
-2016-12-06,Soja,ZS=F,1047.75
-2016-12-07,Algodão,CT=F,72.11
-2016-12-07,Milho,ZC=F,350.5
-2016-12-07,Soja,ZS=F,1049.0
 2016-12-08,Algodão,CT=F,71.42
 2016-12-08,Milho,ZC=F,346.5
 2016-12-08,Soja,ZS=F,1027.0
@@ -7544,3 +7535,8 @@ data,produto,simbolo,fechamento
 2026-12-04,Algodão,CT=F,87.1
 2026-12-04,Milho,ZC=F,444.5
 2026-12-04,Soja,ZS=F,1258.0
+2026-12-07,Algodão,CT=F,87.73
+2026-12-07,Milho,ZC=F,443.25
+2026-12-07,Soja,ZS=F,1254.75
+2026-12-08,Milho,ZC=F,457.5
+2026-12-08,Soja,ZS=F,1253.25
