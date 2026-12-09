@@ -1,16 +1,16 @@
 {
- "rodou_em_utc": "2026-12-08T10:30:29",
+ "rodou_em_utc": "2026-12-09T11:13:37",
  "fontes": {
   "futuros": {
-   "linhas": 4029,
+   "linhas": 4030,
    "falhas": []
   },
   "continuo": {
-   "linhas": 7541,
+   "linhas": 7542,
    "falhas": []
   },
   "ptax": {
-   "linhas": 2506,
+   "linhas": 2507,
    "falhas": []
   },
   "cftc": {
@@ -18,17 +18,17 @@
    "falhas": []
   },
   "b3": {
-   "linhas": 656,
+   "linhas": 675,
    "falhas": []
   },
   "cepea": {
    "linhas": 0,
    "falhas": [
-    "could not convert string to float: '¢ 456.37'"
+    "could not convert string to float: '¢ 453.55'"
    ]
   },
   "faep": {
-   "linhas": 64,
+   "linhas": 79,
    "falhas": []
   },
   "agrural": {
@@ -37,9 +37,9 @@
   }
  },
  "painel": {
-  "futuros_recente": 317,
-  "historico_futuros": 4029,
-  "historico_continuo": 5020,
+  "futuros_recente": 318,
+  "historico_futuros": 4030,
+  "historico_continuo": 5021,
   "cftc": 780,
   "boi_recente": 80
  }
