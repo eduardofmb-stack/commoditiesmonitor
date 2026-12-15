@@ -1,78 +1,78 @@
 data,produto,uf,praca,preco_rs_sc
-2026-12-11,Soja,PR,Paranaguá,168.5
-2026-12-11,Soja,PR,Ponta Grossa,162.0
-2026-12-11,Soja,PR,Guarapuava,160.0
-2026-12-11,Soja,PR,Maringá,159.5
-2026-12-11,Soja,PR,Cascavel,157.0
-2026-12-11,Soja,PR,Francisco Beltrão,158.0
-2026-12-11,Soja,SC,São Francisco do Sul,167.0
-2026-12-11,Soja,RS,Rio Grande,172.0
-2026-12-11,Soja,RS,Erechim,162.0
-2026-12-11,Soja,RS,Passo Fundo,162.0
-2026-12-11,Soja,MT,Rondonópolis,144.0
-2026-12-11,Soja,MT,Primavera do Leste,144.0
-2026-12-11,Soja,MT,Canarana,129.5
-2026-12-11,Soja,MT,Sorriso,135.0
-2026-12-11,Soja,MT,Lucas do Rio Verde,133.0
-2026-12-11,Soja,MT,Sinop,138.0
-2026-12-11,Soja,MT,Campo Novo do Parecis,135.5
-2026-12-11,Soja,MT,Sapezal,135.5
-2026-12-11,Soja,MS,Campo Grande,151.0
-2026-12-11,Soja,MS,Dourados,151.0
-2026-12-11,Soja,MS,São Gabriel do Oeste,148.0
-2026-12-11,Soja,MS,Chapadão do Sul,153.0
-2026-12-11,Soja,DF,Brasília,147.0
-2026-12-11,Soja,GO,Mineiros,150.5
-2026-12-11,Soja,GO,Rio Verde,151.5
-2026-12-11,Soja,GO,Jataí,150.5
-2026-12-11,Soja,SP,Santos,170.0
-2026-12-11,Soja,SP,Orlândia,160.0
-2026-12-11,Soja,SP,Ourinhos,160.0
-2026-12-11,Soja,MG,Uberlândia,148.0
-2026-12-11,Soja,MG,Uberaba,148.0
-2026-12-11,Soja,MG,Unaí,147.0
-2026-12-11,Soja,BA,Luís Eduardo Magalhães,150.5
-2026-12-11,Soja,MA,Balsas,149.0
-2026-12-11,Soja,MA,São Luís,164.0
-2026-12-11,Soja,TO,Palmas,149.0
-2026-12-11,Soja,PI,Uruçuí,141.0
-2026-12-11,Soja,PA,Barcarena,158.0
-2026-12-11,Milho,PR,Paranaguá,66.5
-2026-12-11,Milho,PR,Campo Mourão,59.0
-2026-12-11,Milho,PR,Cascavel,59.0
-2026-12-11,Milho,PR,Maringá,59.0
-2026-12-11,Milho,PR,Ponta Grossa,65.0
-2026-12-11,Milho,PR,Guarapuava,64.0
-2026-12-11,Milho,SP,Campinas (CIF),65.97
-2026-12-11,Milho,SP,Sorocabana,61.76
-2026-12-11,Milho,SP,Mogiana,57.93
-2026-12-11,Milho,MS,Campo Grande,52.0
-2026-12-11,Milho,MS,Dourados,52.0
-2026-12-11,Milho,MS,Chapadão do Sul,52.0
-2026-12-11,Milho,MS,Costa Rica,52.0
-2026-12-11,Milho,MT,Rondonópolis,47.0
-2026-12-11,Milho,MT,Campo Verde,45.5
-2026-12-11,Milho,MT,Tangará da Serra,45.0
-2026-12-11,Milho,MT,Sapezal,45.0
-2026-12-11,Milho,MT,Lucas do Rio Verde,39.0
-2026-12-11,Milho,MT,Sorriso,38.0
-2026-12-11,Milho,MT,Sinop,40.0
-2026-12-11,Milho,MT,Querência,45.0
-2026-12-11,Milho,GO,Itumbiara,53.0
-2026-12-11,Milho,GO,Rio Verde,53.0
-2026-12-11,Milho,MG,Uberaba,57.5
-2026-12-11,Milho,MG,Uberlândia,57.5
-2026-12-11,Milho,MG,Unaí,55.0
-2026-12-11,Milho,MG,Patos de Minas,57.5
-2026-12-11,Milho,SC,Chapecó,68.0
-2026-12-11,Milho,SC,Concórdia,69.0
-2026-12-11,Milho,SC,Campos Novos,67.5
-2026-12-11,Milho,SC,Canoinhas,67.0
-2026-12-11,Milho,RS,Erechim,66.0
-2026-12-11,Milho,RS,Passo Fundo,66.0
-2026-12-11,Milho,RS,Porto Alegre CIF,70.0
-2026-12-11,Milho,BA,Luís Eduardo Magalhães,61.0
-2026-12-11,Milho,MA,Balsas,65.0
-2026-12-11,Milho,DF,Brasília,55.0
-2026-12-11,Milho,TO,Palmas,49.0
-2026-12-11,Milho,PI,Uruçuí,58.0
+2026-12-14,Soja,PR,Paranaguá,167.5
+2026-12-14,Soja,PR,Ponta Grossa,161.5
+2026-12-14,Soja,PR,Guarapuava,159.5
+2026-12-14,Soja,PR,Maringá,158.5
+2026-12-14,Soja,PR,Cascavel,157.0
+2026-12-14,Soja,PR,Francisco Beltrão,158.0
+2026-12-14,Soja,SC,São Francisco do Sul,167.0
+2026-12-14,Soja,RS,Rio Grande,170.0
+2026-12-14,Soja,RS,Erechim,160.0
+2026-12-14,Soja,RS,Passo Fundo,160.0
+2026-12-14,Soja,MT,Rondonópolis,144.0
+2026-12-14,Soja,MT,Primavera do Leste,144.0
+2026-12-14,Soja,MT,Canarana,128.5
+2026-12-14,Soja,MT,Sorriso,133.0
+2026-12-14,Soja,MT,Lucas do Rio Verde,132.0
+2026-12-14,Soja,MT,Sinop,137.0
+2026-12-14,Soja,MT,Campo Novo do Parecis,135.0
+2026-12-14,Soja,MT,Sapezal,135.0
+2026-12-14,Soja,MS,Campo Grande,149.5
+2026-12-14,Soja,MS,Dourados,149.5
+2026-12-14,Soja,MS,São Gabriel do Oeste,147.5
+2026-12-14,Soja,MS,Chapadão do Sul,153.0
+2026-12-14,Soja,DF,Brasília,146.0
+2026-12-14,Soja,GO,Mineiros,150.5
+2026-12-14,Soja,GO,Rio Verde,151.5
+2026-12-14,Soja,GO,Jataí,150.5
+2026-12-14,Soja,SP,Santos,169.0
+2026-12-14,Soja,SP,Orlândia,159.0
+2026-12-14,Soja,SP,Ourinhos,159.0
+2026-12-14,Soja,MG,Uberlândia,148.0
+2026-12-14,Soja,MG,Uberaba,148.0
+2026-12-14,Soja,MG,Unaí,146.0
+2026-12-14,Soja,BA,Luís Eduardo Magalhães,150.0
+2026-12-14,Soja,MA,Balsas,148.0
+2026-12-14,Soja,MA,São Luís,163.0
+2026-12-14,Soja,TO,Palmas,148.0
+2026-12-14,Soja,PI,Uruçuí,140.0
+2026-12-14,Soja,PA,Barcarena,157.0
+2026-12-14,Milho,PR,Paranaguá,66.0
+2026-12-14,Milho,PR,Campo Mourão,59.0
+2026-12-14,Milho,PR,Cascavel,59.0
+2026-12-14,Milho,PR,Maringá,59.0
+2026-12-14,Milho,PR,Ponta Grossa,64.0
+2026-12-14,Milho,PR,Guarapuava,64.0
+2026-12-14,Milho,SP,Campinas (CIF),65.95
+2026-12-14,Milho,SP,Sorocabana,61.76
+2026-12-14,Milho,SP,Mogiana,57.93
+2026-12-14,Milho,MS,Campo Grande,52.5
+2026-12-14,Milho,MS,Dourados,52.5
+2026-12-14,Milho,MS,Chapadão do Sul,52.0
+2026-12-14,Milho,MS,Costa Rica,52.0
+2026-12-14,Milho,MT,Rondonópolis,47.0
+2026-12-14,Milho,MT,Campo Verde,45.5
+2026-12-14,Milho,MT,Tangará da Serra,44.5
+2026-12-14,Milho,MT,Sapezal,44.5
+2026-12-14,Milho,MT,Lucas do Rio Verde,39.0
+2026-12-14,Milho,MT,Sorriso,38.0
+2026-12-14,Milho,MT,Sinop,40.0
+2026-12-14,Milho,MT,Querência,45.0
+2026-12-14,Milho,GO,Itumbiara,52.0
+2026-12-14,Milho,GO,Rio Verde,52.0
+2026-12-14,Milho,MG,Uberaba,57.0
+2026-12-14,Milho,MG,Uberlândia,57.0
+2026-12-14,Milho,MG,Unaí,54.5
+2026-12-14,Milho,MG,Patos de Minas,57.0
+2026-12-14,Milho,SC,Chapecó,68.0
+2026-12-14,Milho,SC,Concórdia,69.0
+2026-12-14,Milho,SC,Campos Novos,67.5
+2026-12-14,Milho,SC,Canoinhas,67.0
+2026-12-14,Milho,RS,Erechim,66.0
+2026-12-14,Milho,RS,Passo Fundo,66.0
+2026-12-14,Milho,RS,Porto Alegre CIF,70.0
+2026-12-14,Milho,BA,Luís Eduardo Magalhães,62.0
+2026-12-14,Milho,MA,Balsas,65.0
+2026-12-14,Milho,DF,Brasília,54.5
+2026-12-14,Milho,TO,Palmas,48.0
+2026-12-14,Milho,PI,Uruçuí,58.0
