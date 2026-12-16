@@ -1,8 +1,8 @@
 {
- "rodou_em_utc": "2026-12-15T11:06:19",
+ "rodou_em_utc": "2026-12-16T10:19:56",
  "fontes": {
   "futuros": {
-   "linhas": 3778,
+   "linhas": 3777,
    "falhas": [
     "CTZ26.NYB: HTTP Error 404: Not Found"
    ]
@@ -12,7 +12,7 @@
    "falhas": []
   },
   "ptax": {
-   "linhas": 2506,
+   "linhas": 2507,
    "falhas": []
   },
   "cftc": {
@@ -20,17 +20,17 @@
    "falhas": []
   },
   "b3": {
-   "linhas": 753,
+   "linhas": 773,
    "falhas": []
   },
   "cepea": {
    "linhas": 0,
    "falhas": [
-    "could not convert string to float: '¢ 459.02'"
+    "could not convert string to float: '¢ 459.70'"
    ]
   },
   "faep": {
-   "linhas": 104,
+   "linhas": 112,
    "falhas": []
   },
   "agrural": {
@@ -39,8 +39,8 @@
   }
  },
  "painel": {
-  "futuros_recente": 298,
-  "historico_futuros": 3778,
+  "futuros_recente": 297,
+  "historico_futuros": 3777,
   "historico_continuo": 5021,
   "cftc": 780,
   "boi_recente": 80
