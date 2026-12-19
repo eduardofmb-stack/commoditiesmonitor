@@ -1,8 +1,8 @@
 {
- "rodou_em_utc": "2026-12-18T10:12:04",
+ "rodou_em_utc": "2026-12-19T10:00:34",
  "fontes": {
   "futuros": {
-   "linhas": 3527,
+   "linhas": 3514,
    "falhas": [
     "ZCZ26.CBT: HTTP Error 404: Not Found",
     "CTZ26.NYB: HTTP Error 404: Not Found"
@@ -21,28 +21,30 @@
    "falhas": []
   },
   "b3": {
-   "linhas": 815,
+   "linhas": 836,
    "falhas": []
   },
   "cepea": {
    "linhas": 0,
    "falhas": [
-    "could not convert string to float: '¢ 461.67'"
+    "could not convert string to float: '¢ 461.04'"
    ]
   },
   "faep": {
-   "linhas": 128,
+   "linhas": 136,
    "falhas": []
   },
   "agrural": {
-   "linhas": 77,
-   "falhas": []
+   "linhas": 0,
+   "falhas": [
+    "<urlopen error [Errno 101] Network is unreachable>"
+   ]
   }
  },
  "painel": {
-  "futuros_recente": 279,
-  "historico_futuros": 3527,
-  "historico_continuo": 5025,
+  "futuros_recente": 280,
+  "historico_futuros": 3514,
+  "historico_continuo": 5026,
   "cftc": 780,
   "boi_recente": 80
  }
